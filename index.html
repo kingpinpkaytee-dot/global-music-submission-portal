@@ -60,6 +60,113 @@
 .dg-identity-reference-note{flex:0 0 100%;margin:2px 0 0;text-align:center;font-size:.68rem;line-height:1.4;color:inherit;opacity:.82}
 @media(max-width:560px){.dg-identity-reference-link{flex-basis:100%;max-width:100%}}
 </style>
+<style id="dg-identity-card-contrast-fix-v2">
+/* Keep verified identity references legible on every page theme. */
+.dg-identity-reference-links .dg-identity-reference-link,
+.dg-identity-reference-links .dg-identity-reference-link:link,
+.dg-identity-reference-links .dg-identity-reference-link:visited,
+.dg-identity-reference-links .dg-identity-reference-link:hover,
+.identity-card .identity-reference-grid .team-outbound-link,
+.identity-card .identity-reference-grid .team-outbound-link:link,
+.identity-card .identity-reference-grid .team-outbound-link:visited,
+.dg-discovery-panel .dg-discovery-link--team-checked{
+  display:flex!important;align-items:center!important;gap:9px!important;
+  background:#fff!important;background-color:#fff!important;
+  color:#172033!important;-webkit-text-fill-color:#172033!important;
+  border:1px solid #cbd5df!important;border-radius:12px!important;
+  opacity:1!important;filter:none!important;text-shadow:none!important;
+  box-shadow:0 3px 10px rgba(5,16,31,.14)!important;
+}
+.dg-identity-reference-links .dg-identity-reference-link *,
+.identity-card .identity-reference-grid .team-outbound-link *,
+.dg-discovery-panel .dg-discovery-link--team-checked *{
+  opacity:1!important;filter:none!important;text-shadow:none!important;
+}
+.dg-identity-reference-links .dg-identity-reference-copy,
+.dg-identity-reference-links .dg-identity-reference-copy strong,
+.dg-identity-reference-links .dg-identity-reference-copy small,
+.identity-card .identity-reference-grid .brand-copy,
+.identity-card .identity-reference-grid .brand-copy strong,
+.identity-card .identity-reference-grid .brand-copy small,
+.dg-discovery-panel .dg-discovery-link--team-checked .dg-discovery-copy,
+.dg-discovery-panel .dg-discovery-link--team-checked .dg-discovery-copy strong,
+.dg-discovery-panel .dg-discovery-link--team-checked .dg-discovery-copy small{
+  color:#172033!important;-webkit-text-fill-color:#172033!important;
+  font-weight:600!important;
+}
+.dg-identity-reference-links .dg-identity-reference-copy strong,
+.identity-card .identity-reference-grid .brand-copy strong,
+.dg-discovery-panel .dg-discovery-link--team-checked .dg-discovery-copy strong{
+  color:#081827!important;-webkit-text-fill-color:#081827!important;
+  font-size:.88rem!important;font-weight:850!important;
+}
+.dg-identity-reference-links .dg-identity-reference-copy small,
+.identity-card .identity-reference-grid .brand-copy small,
+.dg-discovery-panel .dg-discovery-link--team-checked .dg-discovery-copy small{
+  color:#465568!important;-webkit-text-fill-color:#465568!important;
+  font-size:.76rem!important;font-weight:600!important;line-height:1.35!important;
+}
+.dg-identity-reference-links .dg-identity-reference-logo,
+.identity-card .identity-reference-grid .brand-mark,
+.dg-discovery-panel .dg-discovery-link--team-checked .dg-discovery-mark{
+  display:grid!important;place-items:center!important;flex:0 0 38px!important;
+  width:38px!important;height:38px!important;min-width:38px!important;
+  border-radius:10px!important;background:#e8f5fb!important;
+  color:#185776!important;opacity:1!important;filter:none!important;
+}
+.dg-identity-reference-links .dg-identity-reference-link[data-brand="findglocal"] .dg-identity-reference-logo,
+.identity-card .identity-reference-grid .team-outbound-link[data-brand="findglocal"] .brand-mark,
+.dg-discovery-panel .dg-discovery-link--findglocal .dg-discovery-mark{
+  background:#e6f5fc!important;color:#0876a8!important;
+}
+.dg-identity-reference-links .dg-identity-reference-logo svg,
+.identity-card .identity-reference-grid .brand-mark svg,
+.dg-discovery-panel .dg-discovery-link--team-checked .dg-discovery-mark svg{
+  display:block!important;width:26px!important;height:26px!important;
+  opacity:1!important;visibility:visible!important;filter:none!important;
+  fill:currentColor!important;color:inherit!important;
+}
+.dg-identity-reference-links .dg-identity-reference-logo svg path,
+.identity-card .identity-reference-grid .brand-mark svg path,
+.dg-discovery-panel .dg-discovery-link--team-checked .dg-discovery-mark svg path{
+  fill:currentColor!important;stroke:none!important;opacity:1!important;
+}
+.dg-identity-reference-links .dg-identity-reference-logo svg circle,
+.dg-discovery-panel .dg-discovery-link--findglocal .dg-discovery-mark svg circle{
+  fill:#fff!important;stroke:none!important;opacity:1!important;
+}
+.dg-identity-reference-links .dg-identity-reference-check,
+.dg-identity-reference-links .dg-identity-reference-check *,
+.identity-card .identity-reference-grid .team-link-check,
+.identity-card .identity-reference-grid .team-link-check *{
+  color:#147d43!important;-webkit-text-fill-color:#147d43!important;
+  opacity:1!important;font-weight:800!important;
+}
+.dg-identity-reference-links .dg-identity-reference-check svg,
+.identity-card .identity-reference-grid .team-link-check svg{
+  display:inline-block!important;width:13px!important;height:13px!important;
+  fill:none!important;stroke:#147d43!important;opacity:1!important;
+}
+.dg-identity-reference-links .dg-identity-reference-check svg path,
+.identity-card .identity-reference-grid .team-link-check svg path{
+  fill:none!important;stroke:#147d43!important;stroke-width:1.8!important;
+}
+.dg-identity-reference-links .dg-identity-reference-label{
+  color:#f3df9a!important;-webkit-text-fill-color:#f3df9a!important;
+}
+.dg-identity-reference-links .dg-identity-reference-note{
+  color:inherit!important;-webkit-text-fill-color:currentColor!important;
+}
+.dg-identity-reference-links .dg-identity-reference-link:hover,
+.identity-card .identity-reference-grid .team-outbound-link:hover,
+.dg-discovery-panel .dg-discovery-link--team-checked:hover{
+  border-color:#d5ad32!important;transform:translateY(-1px);
+  box-shadow:0 7px 18px rgba(5,16,31,.18)!important;
+}
+@media(max-width:560px){
+ .dg-identity-reference-links .dg-identity-reference-link{flex-basis:100%!important;max-width:100%!important}
+}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="wrap nav">
